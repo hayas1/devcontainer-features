@@ -11,6 +11,7 @@
         "source=${localEnv:HOME}/.config/gh/,target=/home/vscode/.config/gh/,type=bind",
         "source=${localEnv:HOME}/.config/gcloud/,target=/home/vscode/.config/gcloud/,type=bind",
         "source=${localEnv:HOME}/.aws/,target=/home/vscode/.aws/,type=bind",
+        "source=${localEnv:HOME}/.azure/,target=/home/vscode/.azure/,type=bind",
         "source=${localEnv:HOME}/.kube/,target=/home/vscode/.kube/,type=bind",
         "source=${localEnv:HOME}/.helm/,target=/home/vscode/.helm/,type=bind",
         "source=${localEnv:HOME}/.claude/,target=/home/vscode/.claude/,type=bind",
